@@ -1,0 +1,254 @@
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fff5f8;
+    color: #684653;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ffc1d6, #f8a9c5);
+    color: #713d52;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #ffe0eb;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #9c526e;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e66c9c;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    background-color: #ffe1eb;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 20px;
+    margin-bottom: 45px;
+}
+
+.welcome h2 {
+    color: #a64e70;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+/* SECTION TITLES */
+section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    color: #bd6485;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+/* COURSE GRID */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+/* COURSE CARDS */
+.course-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(210, 110, 150, 0.15);
+    transition: 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(210, 110, 150, 0.25);
+}
+
+.course-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #ae5879;
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.card-content p {
+    font-size: 14px;
+}
+
+/* CATEGORY */
+.category {
+    display: inline-block;
+    background-color: #ffe1ec;
+    color: #ae5879;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.duration {
+    margin: 12px 0;
+    color: #9d6277;
+}
+
+/* BUTTONS */
+.pink-button {
+    display: inline-block;
+    background-color: #ed9fbd;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    margin-top: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pink-button:hover {
+    background-color: #d8759b;
+    transform: scale(1.04);
+}
+
+/* VIDEO SECTION */
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.video-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(210, 110, 150, 0.15);
+}
+
+.video-card h3 {
+    color: #ae5879;
+    margin-bottom: 15px;
+}
+
+.video-card video {
+    width: 100%;
+    border-radius: 12px;
+    background-color: #ffe1eb;
+}
+
+.video-card p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* INFORMATION SECTION */
+.info {
+    background-color: #ffe8f0;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.info ul {
+    padding-left: 25px;
+}
+
+.info li {
+    margin-bottom: 12px;
+}
+
+.total {
+    color: #ae5879;
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f5b4cc;
+    color: #713d52;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .course-container,
+    .video-container {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+}
